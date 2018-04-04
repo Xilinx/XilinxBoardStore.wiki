@@ -30,5 +30,7 @@ The following fields of xitem json are taken from user :
 # Version:
 
 Python Version Supported: 2.7.x
+
 Board Schema File Supported: 2.0
+
 Xitem.json Schema version : 1.1
