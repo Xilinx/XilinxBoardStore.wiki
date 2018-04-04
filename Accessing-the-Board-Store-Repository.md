@@ -2,7 +2,7 @@
 
 ### Set the download path to the xhub
 ```tcl
-set_property LOCAL_ROOT_DIR {/home/user/my_board_store} [xhub::get_xstores xilinx_board_store]
+set_property LOCAL_ROOT_DIR {/home/my_board_store} [xhub::get_xstores xilinx_board_store]
 ```
 
 ### Get the initial meta data files
