@@ -20,7 +20,7 @@ xilinxgitops_RO@xilinx.com
 
 ------------------------------
 
-## How to Modify an Existing XItem in the Repository
+## How to Modify an Existing board data file in the Repository
 
 [Modify an existing xitem in the repository](Modify-an-XItem-in-the-Repository)
 
