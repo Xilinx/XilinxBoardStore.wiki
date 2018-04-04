@@ -5,9 +5,8 @@ The following tags are inferred from the board.xml file in to xitem.json .
 
 `<board schema_version="2.0" vendor="em.avnet.com" name="minized" display_name="MiniZed" url="http://www.minized.org" preset_file="preset.xml" >`
 
-`<file_version>1.2</file_version>
-<description>MiniZed is a avnet board</description>
-`
+`<file_version>1.2</file_version>`
+`<description>MiniZed is a avnet board</description>`
 1. name :: 'name' in xitem
 2. display_name :: 'display' in xitem
 3. vendor :: 'company' in xitem
