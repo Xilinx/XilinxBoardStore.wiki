@@ -7,7 +7,8 @@ The following tags are inferred from the board.xml file in to xitem.json .
 
 `<file_version>1.2</file_version>
 `
-`<description>MiniZed is a avnet board</description>`
+`<description>MiniZed is a avnet board</description>
+`
 1. name :: 'name' in xitem
 2. display_name :: 'display' in xitem
 3. vendor :: 'company' in xitem
