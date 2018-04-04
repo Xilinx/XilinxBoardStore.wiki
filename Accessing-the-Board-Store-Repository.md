@@ -1,0 +1,36 @@
+# Vivado Tcl Flow
+
+### Set the download path to the xhub
+```tcl
+set_property LOCAL_ROOT_DIR {/home/user/my_board_store} [xhub::get_xstores xilinx_board_store]
+```
+
+### Get the initial meta data files
+```tcl
+xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
+```
+
+### Get the list of xitems available in the store
+```tcl
+xhub::get_xitems
+You can run "report_property" on individual object to see list of properties
+```
+
+### Install all or selected xitems
+```tcl
+xhub::install [xhub::get_xitems]
+xhub::install [xhub::get_xitems *myboard*]
+```
+
+### Uninstall all or selected xitems
+```tcl
+xhub::uninstall [xhub::get_xitems]
+xhub::uninstall [xhub::get_xitems *myboard*]
+```
+
+***
+
+# GUI Flow
+> **_The screenshots have been updated to the upcoming Vivado 2018.1 release_**
+In the menu bar, go choose *Tools->Settings->Board Repository Defaults*
+
