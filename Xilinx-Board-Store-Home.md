@@ -7,20 +7,16 @@ To contribute, either by adding a new board as a xitem, or by modifying an exist
 xilinxgitops_RO@xilinx.com
 
 ------------------------------
-
 ## User Access to the Xilinx Board Store
 
 [How to use the Xilinx Board Store](Accessing-the-Board-Store-Repository)
 
 ------------------------------
-
 ## How to Contribute a New board data files to the Repository
 
+[Initial Setup Flow for the Contributor](Contributor-Setup-Steps)
+
 [Adding a new xitem to the repository](Adding-a-New-XItem-to-the-Repository)
-
-------------------------------
-
-## How to Modify an Existing board data file in the Repository
 
 [Modify an existing xitem in the repository](Modify-an-XItem-in-the-Repository)
 
