@@ -42,8 +42,15 @@ xhub::update [xhub::get_xitems *myboard*]
 > **_The screenshots have been updated to the upcoming Vivado 2018.1 release_**
 
 ## Install to global Board Repository
+The global board repository paths are inferred to each new project and inferred only once during new project creation. 
 
 In the menu bar, go choose *Tools->Settings->Board Repository Defaults*
+
+* Select a download location
+* Click Apply
+* Click Refresh Catalog button
+* Click Install latest version
+* Click OK
 
 ![Figure 1 - Tool Settings](https://github.com/Xilinx/XilinxBoardStore/blob/master/images/tool-settings_board-repository_tab.JPG)
 
