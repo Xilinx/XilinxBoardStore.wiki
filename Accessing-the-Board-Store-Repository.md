@@ -42,3 +42,4 @@ xhub::update [xhub::get_xitems *myboard*]
 > **_The screenshots have been updated to the upcoming Vivado 2018.1 release_**
 In the menu bar, go choose *Tools->Settings->Board Repository Defaults*
 
+[[/images/tool-settings_board-repository_tab.JPG]]
