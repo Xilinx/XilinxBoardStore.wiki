@@ -9,12 +9,6 @@ The following tags are directly inferred from the board.xml file in to xitem.jso
 `
 `<description>MiniZed is a avnet board</description>
 `
-1. name :: 'name' in xitem
-2. display_name :: 'display' in xitem
-3. vendor :: 'company' in xitem
-4. url :: 'website' in xitem
-5. file_version :: 'revision' in xitem
-6. description :: 'description' in xitem
 
 | property in xitem | Attribute in board xml |
 | --- | --- |
@@ -22,8 +16,8 @@ The following tags are directly inferred from the board.xml file in to xitem.jso
 | `display` | `display_name` attribute in `board` tag |
 | `company` | `vendor` attribute in `board` tag  |
 | `website` | `url` attribute in `board` tag |
-| `name` | `name` attribute in `board` tag  |
-| `display` | `display_name` attribute in `board` tag |
+| `revision` | `file_version` tag   |
+| `description` | `description` tag |
  
 The following fields of xitem json are taken from user : 
 1. company_display
