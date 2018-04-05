@@ -40,6 +40,13 @@ xhub::update [xhub::get_xitems *myboard*]
 
 # GUI Flow
 > **_The screenshots have been updated to the upcoming Vivado 2018.1 release_**
+
+## Install to global Board Repository
+
 In the menu bar, go choose *Tools->Settings->Board Repository Defaults*
 
-[[/images/tool-settings_board-repository_tab.JPG]]
+![Figure 1 - Tool Settings](https://github.com/Xilinx/XilinxBoardStore/blob/master/images/tool-settings_board-repository_tab.JPG)
+
+## Install to per project Board Repository
+
+![Figure 2 - Project Settings](https://github.com/Xilinx/XilinxBoardStore/blob/master/images/tool-settings_project-settings_board-repository_tab.JPG)
