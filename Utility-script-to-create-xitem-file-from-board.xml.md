@@ -16,6 +16,11 @@ The following tags are directly inferred from the board.xml file in to xitem.jso
 5. file_version :: 'revision' in xitem
 6. description :: 'description' in xitem
 
+| property in xitem | Attribute in board xml |
+| --- | --- |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
+
 The following fields of xitem json are taken from user : 
 1. company_display
 2. author
