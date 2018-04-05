@@ -18,9 +18,13 @@ The following tags are directly inferred from the board.xml file in to xitem.jso
 
 | property in xitem | Attribute in board xml |
 | --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
-
+| `name` | `name` attribute in `board` tag  |
+| `display` | `display_name` attribute in `board` tag |
+| `company` | `vendor` attribute in `board` tag  |
+| `website` | `url` attribute in `board` tag |
+| `name` | `name` attribute in `board` tag  |
+| `display` | `display_name` attribute in `board` tag |
+ 
 The following fields of xitem json are taken from user : 
 1. company_display
 2. author
