@@ -15,7 +15,8 @@ xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
 ### Get the list of xitems available in the store
 ```tcl
 xhub::get_xitems
-You can run "report_property" on individual object to see list of properties
+You can run "report_property" on individual object to see list of properties e.g
+report_property [lindex [xhub::get_xitems] 0]
 ```
 
 ### Install all or selected xitems
