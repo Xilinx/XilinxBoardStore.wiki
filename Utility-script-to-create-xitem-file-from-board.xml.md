@@ -29,7 +29,7 @@ The following fields of xitem are indirectly inferred from the board.xml:
  
 `python generate_xitem_json.py -help` (To get the details of arguements for script)
 
-`python generate_xitem_json.py --board_file <board_path>  --author <author_name> --company_display_name <company_name> --company_url <comapnY-url>
+`python generate_xitem_json.py --board_file <board_path>  --author <author_name> --company_display_name <company_name> --company_url <comapny-url>
 `  
 # Version:
 
