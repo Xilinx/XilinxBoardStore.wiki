@@ -9,6 +9,7 @@ The following tags are directly inferred from the board.xml file in to xitem.jso
 `
 `<description>MiniZed is a avnet board</description>
 `
+
 The properties of xitem along with their direct mapping fields in board xml are as follows.
 
 
