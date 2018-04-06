@@ -43,25 +43,29 @@ git config --global USER.email your_email@your_company.com
 
 ## 4. Setting up the Local Repository
 
-Clone the repository you have forked in earlier step
-Refer [- Branch For Contribution](https://github.com/Xilinx/XilinxBoardStore/wiki/Current-Branch-for-Contribution)
+Clone the repository you have forked in earlier step. 
+Refer '[Branch-for-Contribution](https://github.com/Xilinx/XilinxBoardStore/wiki/Current-Branch-for-Contribution)' to choose appropriate branch
 
   On Windows
   ```bash
   cd <WORKING_DIR>
+  mkdir MY_GIT_REPO1
+  cd MY_GIT_REPO1
   git clone https://github.com/<USER>/XilinxBoardStore.git -b <branch>
   ```
 
   On Linux
   ```bash
   cd <WORKING_DIR>
+  mkdir MY_GIT_REPO1
+  cd MY_GIT_REPO1
   git clone https://<USER>@github.com/<USER>/XilinxBoardStore.git -b <branch>
   ```
   You will need to enter your github password when prompted.
 
-  Now you have cloned the repo directories under *\<WORKING_DIR\>/XilinxBoardStore*
+  Now you have cloned the repo directories under *\<WORKING_DIR\>/MY_GIT_REPO1/XilinxBoardStore*
 
-  cd \<WORKING_DIR\>/XilinxBoardStore
+  cd \<WORKING_DIR\>/MY_GIT_REPO1/XilinxBoardStore
   ```bash
   git status
   ```
