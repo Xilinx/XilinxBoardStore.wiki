@@ -52,8 +52,8 @@ In the menu bar, go choose *Tools->Settings->Board Repository Defaults*
 * Click Install latest version
 * Click OK
 
-![Figure 1 - Tool Settings](https://github.com/Xilinx/XilinxBoardStore/blob/master/images/tool-settings_board-repository_tab.JPG)
+[[/images/tool-settings_board-repository_tab.JPG|align=center|width=600px|alt=Figure 1 - Tool Settings]]
 
 ## Install to per project Board Repository
 
-![Figure 2 - Project Settings](https://github.com/Xilinx/XilinxBoardStore/blob/master/images/tool-settings_project-settings_board-repository_tab.JPG)
+[[/images/tool-settings_project-settings_board-repository_tab.JPG|align=center|width=600px|alt=Figure 2 - Project Settings]]
