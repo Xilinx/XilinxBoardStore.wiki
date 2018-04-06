@@ -70,6 +70,7 @@ python ./utility/add_xitem_entry.py --store_dir ./ --xitem_file ./boards/<MY_COM
 ```
 
 ***
+
 ### 5. Test your board if getting loaded in Vivado ( Optional Step )
 Now before sending your changes in a pull request, optionally you can validate the local changes.
 Below steps ensures that your newly created board xitem gets loaded and detected by the Vivado.
@@ -89,9 +90,34 @@ set_param ...
 set_property LOCAL_ROOT_DIR "<WORKING_DIR>/MY_STORE_ROOT_DIR" [xhub::get_xstores xilinx_board_store]
 xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
 
-#Add newly created board to downloaded store
+#Patch newly created board to downloaded store
 mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>
 cp -r <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/* <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/
-cp -f <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/catalog/<item_catalog_file>  <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/Vivado/<VIVADO-RELEASE_VERSION e.g 2018.1>/catalog/
+
+#Patch store catalog files
+cp -f <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/catalog/<item_catalog_file>  <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/Vivado/<VIVADO-RELEASE_VERSION e.g 2018.1>/catalog/<item_catalog_file>
+
+#Trigger refresh
+set_property LOCAL_ROOT_DIR “” [xhub::get_xstores xilinx_board_store]
+set_property LOCAL_ROOT_DIR "<WORKING_DIR>/MY_STORE_ROOT_DIR" [xhub::get_xstores xilinx_board_store]
+
+#Check if newly added board appears in the command list
+join [xhub::get_xitems -of_objects [xhub::get_xstores xilinx_board_store]] \n
 
 ```
+
+***
+
+### 6. Submit and Generate a pull request for the changes
+
+```bash
+cd <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore
+git checkout <branch>
+git add .
+git status
+git commit -m "message for the change"
+git push
+```
+
+Once your changes are submitted to your cloned repository.  Generate the pull request from your cloned repo. XilinxBoardStore gatekeepers automatically gets a notification and they will review and submit your changes. 
+Check '[how to generate pull request](https://help.github.com/articles/about-pull-requests/)' for more details.
