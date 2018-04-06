@@ -28,5 +28,7 @@ The following fields for xitem entry are taken from user :
 # Version:
 
 Python Version Supported: 2.7.x
+
 Store catalog version Supported: 2.0
+
 Xitem.json Schema version : 1.1
