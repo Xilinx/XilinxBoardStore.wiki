@@ -11,6 +11,8 @@ The expectation is that you have already developed the board data file and are r
 
 Note: Additional information about Creating new board files can be found inside the [Vivado Design Suite User Guide](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug895-vivado-system-level-design-entry.pdf#nameddest=xBoardInterfaceFile)(UG895)
 
+***
+
 ### 2. Copy new developed board data file inside cloned repo
 
 **Note:** If you have not already cloned the repository, then clone the latest repository and appropriate branch. 
@@ -25,6 +27,8 @@ mkdir <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BO
 #Copy your board data files inside
 cp -r <MY_DEVELOPED_BOARD>/* <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/
 ```
+
+***
 
 ### 3. Create the Xitem json metadata File for new board
 The xitem json is used by the Board Store engine. It includes the list of brief details about board data file along with revision history, author and so forth. The xitem JSON is saved under the board directory and is named xitem.json
@@ -45,7 +49,9 @@ python ./utility/generate_xitem_json.py --board_file ./boards/<MY_COMPANY>/<MY_N
 ls ./boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/xitem.json
 ```
 
-### 4. Add new Xitem entry in the store catalog file ( Optional Step )
+***
+
+### 4. Update store catalog file
 The store catalog file refers to a meta data file which defines and filters supported xitems for each xilinx products and release, its driven from [xstore.json](https://github.com/Xilinx/XilinxBoardStore/blob/2018.1-dev/catalog/xstore.json) file for the store
 
 To add a entry in store catalog file, use the following python script:
@@ -60,5 +66,32 @@ cd <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore
 #Type 'python ./utility/add_xitem_entry.py --help' for more details.
 
 python ./utility/add_xitem_entry.py --store_dir ./ --xitem_file ./boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/xitem.json  --description "Adding <MY_NEW_BOARD_SHORT_NAME> <BOARD_REVISION> to the XilinxBoardStore" --product Vivado --version "<VIVADO-RELEASE_VERSION e.g 2018.1>" 
+
+```
+
+***
+### 5. Test your board if getting loaded in Vivado ( Optional Step )
+Now before sending your changes in a pull request, optionally you can validate the local changes.
+Below steps ensures that your newly created board xitem gets loaded and detected by the Vivado.
+
+```bash
+mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR
+cd <WORKING_DIR>
+```
+
+Launch Vivado Tcl Console and invoke following commands
+
+```tcl
+#Contact Xilinx to get the parameters to enable this feature, set it here
+set_param ...
+
+#Download one copy of store metadata file
+set_property LOCAL_ROOT_DIR "<WORKING_DIR>/MY_STORE_ROOT_DIR" [xhub::get_xstores xilinx_board_store]
+xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
+
+#Add newly created board to downloaded store
+mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>
+cp -r <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/* <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/
+cp -f <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/catalog/<item_catalog_file>  <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/Vivado/<VIVADO-RELEASE_VERSION e.g 2018.1>/catalog/
 
 ```
