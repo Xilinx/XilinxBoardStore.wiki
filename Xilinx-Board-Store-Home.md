@@ -14,7 +14,7 @@ xilinxgitops_RO@xilinx.com
 ------------------------------
 ## How to Contribute a New board data files to the Repository
 
-[Initial Setup Flow for the Contributor](Contributor-Setup-Steps)
+[Initial Setup Flow for the Contributor](Initial-Setup-Flow-for-the-Contributor)
 
 [Adding a new xitem to the repository](Adding-a-New-XItem-to-the-Repository)
 
