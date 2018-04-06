@@ -5,9 +5,9 @@ The properties of xitem along with their direct mapping xitem fields in board st
 
 | property of xitem in board store catalog file xitem | property in xitem json file |
 | --- | --- |
-| `name` | `name` attribute in `board` tag  |
-| `display` | `display_name` attribute in `board` tag |
-| `company` | `vendor` attribute in `board` tag  |
+| `name` | `name` attribute in xitem json  |
+| `display` | `display` attribute in xitem json |
+| `company` | `company` attribute in xitem json  |
 | `revision` | `revision` tag   |
 
  
