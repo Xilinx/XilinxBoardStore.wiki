@@ -37,7 +37,7 @@ To generate a new xitem.json file, use the following python script:
 
 [Utility-script-to-create-xitem-file-from-board-xml](https://github.com/Xilinx/XilinxBoardStore/wiki/Utility-script-to-create-xitem-file-from-board.xml)
 
-**Typical Command Usage :**
+_Typical Command Usage :_
 
 ```bash
 cd <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore
@@ -90,7 +90,7 @@ To add a entry in store catalog file, use the following python script:
 
 [Utility-script-to-add-xitem-entry-in-store-catalog-file](https://github.com/Xilinx/XilinxBoardStore/wiki/Utility-script-to-add-xitem-entry-in-store-catalog-file)
 
-**Typical Command Usage :**
+_Typical Command Usage :_
 
 ```bash
 #Invoke commands in bash shell
@@ -100,7 +100,7 @@ python <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/utility/add_xitem_entry.py --
 
 ```
 
-#### D. Trigger refresh from Vivado Tcl Console
+#### Step-4(E): Trigger refresh from Vivado Tcl Console
 
 ```tcl
 set_property LOCAL_ROOT_DIR “” [xhub::get_xstores xilinx_board_store]
