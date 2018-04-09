@@ -51,7 +51,31 @@ ls ./boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/xitem.json
 
 ***
 
-### 4. Update store catalog file
+### 4. Test your board if getting loaded in Vivado ( Optional Step )
+Now before sending your changes in a pull request, optionally you can validate the local changes.
+Below steps ensures that your newly created board xitem gets loaded and detected by the Vivado.
+
+#### A. Setup download location, Launch Vivado Tcl Console and invoke following commands
+
+```bash
+mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR
+cd <WORKING_DIR>
+```
+
+```tcl
+#Contact Xilinx to get the parameters to enable this feature, set it here
+set_param ...
+
+#Download one copy of store metadata file
+set_property LOCAL_ROOT_DIR "<WORKING_DIR>/MY_STORE_ROOT_DIR" [xhub::get_xstores xilinx_board_store]
+xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
+
+#### B. Patch newly created board to downloaded store
+
+mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>
+cp -r <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/* <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/
+
+#### C. Update store catalog file
 The store catalog file refers to a meta data file which defines and filters supported xitems for each xilinx products and release, its driven from [xstore.json](https://github.com/Xilinx/XilinxBoardStore/blob/2018.1-dev/catalog/xstore.json) file for the store
 
 To add a entry in store catalog file, use the following python script:
@@ -65,39 +89,13 @@ cd <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore
 
 #Type 'python ./utility/add_xitem_entry.py --help' for more details.
 
-python ./utility/add_xitem_entry.py --store_dir ./ --xitem_file ./boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/xitem.json  --description "Adding <MY_NEW_BOARD_SHORT_NAME> <BOARD_REVISION> to the XilinxBoardStore" --product Vivado --version "<VIVADO-RELEASE_VERSION e.g 2018.1>" 
+python <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/utility/add_xitem_entry.py --store_dir <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/ --xitem_file <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/xitem.json  --description "Adding <MY_NEW_BOARD_SHORT_NAME> <BOARD_REVISION> to the XilinxBoardStore" --product Vivado --version "<VIVADO-RELEASE_VERSION e.g 2018.1>" 
 
 ```
 
-***
-
-### 5. Test your board if getting loaded in Vivado ( Optional Step )
-Now before sending your changes in a pull request, optionally you can validate the local changes.
-Below steps ensures that your newly created board xitem gets loaded and detected by the Vivado.
-
-```bash
-mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR
-cd <WORKING_DIR>
-```
-
-Launch Vivado Tcl Console and invoke following commands
+#### D. Trigger refresh
 
 ```tcl
-#Contact Xilinx to get the parameters to enable this feature, set it here
-set_param ...
-
-#Download one copy of store metadata file
-set_property LOCAL_ROOT_DIR "<WORKING_DIR>/MY_STORE_ROOT_DIR" [xhub::get_xstores xilinx_board_store]
-xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
-
-#Patch newly created board to downloaded store
-mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>
-cp -r <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/* <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/
-
-#Patch store catalog files
-cp -f <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/catalog/<item_catalog_file>  <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/Vivado/<VIVADO-RELEASE_VERSION e.g 2018.1>/catalog/<item_catalog_file>
-
-#Trigger refresh
 set_property LOCAL_ROOT_DIR “” [xhub::get_xstores xilinx_board_store]
 set_property LOCAL_ROOT_DIR "<WORKING_DIR>/MY_STORE_ROOT_DIR" [xhub::get_xstores xilinx_board_store]
 
@@ -108,7 +106,7 @@ join [xhub::get_xitems -of_objects [xhub::get_xstores xilinx_board_store]] \n
 
 ***
 
-### 6. Submit and Generate a pull request for the changes
+### 5. Submit and Generate a pull request for the changes
 
 ```bash
 cd <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore
