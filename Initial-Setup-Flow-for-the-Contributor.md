@@ -65,7 +65,7 @@ Refer '[Branch-for-Contribution](https://github.com/Xilinx/XilinxBoardStore/wiki
 
   Now you have cloned the repo directories under *\<WORKING_DIR\>/MY_GIT_REPO1/XilinxBoardStore*
 
-  cd \<WORKING_DIR\>/MY_GIT_REPO1/XilinxBoardStore
   ```bash
+  cd \<WORKING_DIR\>/MY_GIT_REPO1/XilinxBoardStore
   git status
   ```
