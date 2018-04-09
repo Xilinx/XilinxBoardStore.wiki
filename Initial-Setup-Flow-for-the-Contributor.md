@@ -23,9 +23,10 @@ The contributor must follow the following steps to setup the GitHub account and 
 ## 2. Setting Up the Proxy
 
 If you have already cloned the repository then skip this step. Otherwise to pull this repository from within a firewall you will need to configure http.proxy and https.proxy as some company might enforce HTTPS over HTTP.  Note this setting may be different for your system.  If you have questions contact your IT network administrator:
+
 ```bash
-git config --global https.proxy https://proxy:80
-git config --global http.proxy http://proxy:80
+git config --global https.proxy "<your https-proxy-value e.g - https://proxy:8080>"
+git config --global http.proxy "<your http-proxy-value e.g - http://proxy:8080>"
 ```
 
 **Note:** 
