@@ -3,14 +3,14 @@
 Now before sending your changes in a pull request, optionally you can validate the local changes.
 Below steps ensures that your newly created board xitem gets loaded and detected by the Vivado.
 
-#### A): Setup download location 
+#### A) Setup download location 
 
 ```bash
 mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR
 cd <WORKING_DIR>
 ```
 
-#### B): Launch Vivado Tcl Console and invoke following commands
+#### B) Launch Vivado Tcl Console and invoke following commands
 
 ```tcl
 #Contact Xilinx to get the parameters to enable this feature, set it here
@@ -22,7 +22,7 @@ xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
 
 ```
 
-#### C): Patch newly created board to downloaded store
+#### C) Patch newly created board to downloaded store
 
 ```bash
 #Invoke commands in bash shell
@@ -48,7 +48,7 @@ python <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/utility/add_xitem_entry.py --
 
 ```
 
-#### E): Trigger refresh from Vivado Tcl Console
+#### E) Trigger refresh from Vivado Tcl Console
 
 ```tcl
 set_property LOCAL_ROOT_DIR “” [xhub::get_xstores xilinx_board_store]
