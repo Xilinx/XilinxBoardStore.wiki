@@ -11,7 +11,7 @@ _In this document, the Git branch can be refered as *master* or *\<branch\>* but
 The contributor must follow the following steps to setup the GitHub account and prepare the local repository.
 
 1. Create a github account \<USER\> from http://www.github.com . For Windows users, download and install git on your machine (GitHub for Windows). For Linux users, a Git client can be downloaded from GitHub if it is not already installed.
-2. Ask for permission to XilinxBoardStore repository by sending an e-mail to xilinxgitops_RO@xilinx.com with your GitHub username. The permission is needed to be able to send push requests to the Gate Keepers.
+2. Ask for permission to XilinxBoardStore repository by sending an e-mail to xilinx_store_support@xilinx.com with your GitHub username. The permission is needed to be able to send push requests to the Gate Keepers.
 3. Sign on to github.com
 4. Click Xilinx icon below *Organizations* at lower left side by your account name \<USER\> 
 5. Click XilinxBoardStore from the list of Repositories
