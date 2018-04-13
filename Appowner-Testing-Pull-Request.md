@@ -13,7 +13,8 @@ cd <WORKING_DIR>
 #### B) Launch Vivado Tcl Console and invoke following commands
 
 ```tcl
-#Contact Xilinx to get the parameters to enable this feature, set it here
+#Contact Xilinx to get the parameters to enable this feature, Write an email to : 'danielm@xilinx.com'
+#set it here
 set_param ...
 
 #Download one copy of store metadata file
