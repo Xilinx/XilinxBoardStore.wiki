@@ -1,4 +1,4 @@
-_### Contact Xilinx for how to enable this feature_
+_### Contact Xilinx for how to enable this feature. Write an email to : 'danielm@xilinx.com' _
 
 # Vivado Tcl Flow
 
