@@ -10,13 +10,13 @@ The properties of xitem along with their direct mapping xitem fields in board st
 | `company` | `company` attribute in xitem json  |
 | `revision` | `revision` tag   |
 
- 
-The following fields for xitem entry are taken from user : 
-| property of xitem in board store catalog file xitem | Usage  |
-| --- | --- |
-| `commit_id` | Commit-id of the xitem file when it is submitted in github   |
-| `history` | Description of the newly added board |
+The following fields for xitem entry are taken from user :
 
+| property of xitem in board store catalog file xitem | Usage |
+| --- | --- |
+| `commit_id` | Commit-id of the xitem file when it is submitted in github  |
+| `history` | Description of the newly added board |
+ 
 # Commands : 
  
 `python add_xitem_entry.py -help` (To get the details of arguements for script)
