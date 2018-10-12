@@ -37,23 +37,3 @@ xhub::update [xhub::get_xitems]
 xhub::update [xhub::get_xitems *myboard*]
 ```
 ***
-
-# GUI Flow
-> **_The screenshots have been updated to the upcoming Vivado 2018.1 release_**
-
-## Install to global Board Repository
-The global board repository paths are inferred to each new project and inferred only once during new project creation. 
-
-In the menu bar, go choose *Tools->Settings->Board Repository Defaults*
-
-* Select a download location
-* Click Apply
-* Click Refresh Catalog button
-* Click Install latest version
-* Click OK
-
-[[/images/tool-settings_board-repository_tab.JPG|align=center|width=600px|alt=Figure 1 - Tool Settings]]
-
-## Install to per project Board Repository
-
-[[/images/tool-settings_project-settings_board-repository_tab.JPG|align=center|width=600px|alt=Figure 2 - Project Settings]]
