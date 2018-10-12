@@ -1,6 +1,6 @@
 _### Contact Xilinx for how to enable this feature. Write an email to : 'danielm@xilinx.com'_
 
-# Vivado Tcl Flow to install boards
+# Vivado Tcl Flow to install boards and set board repo path
 
 ### Set the download path to the xhub
 ```tcl
@@ -18,7 +18,7 @@ xhub::install [xhub::get_xitems]
 xhub::install [xhub::get_xitems *myboard*]
 ```
 
-# How to access installed board files in project flow ?
+### How to access installed board files in project flow ?
 ```tcl
 set_param board.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores xilinx_board_store]]
 ```
