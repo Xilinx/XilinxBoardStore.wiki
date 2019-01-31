@@ -37,6 +37,9 @@ The following fields of xitem are indirectly inferred from the board.xml:
 
 `python generate_xitem_json.py --board_file <board_path>  --author <author_name> --company_display_name <company_name> --company_url <comapny-url>
 `  
+# Note:
+Please use the utility script in master branch. 
+
 # Version:
 
 Python Version Supported: 2.7.x
