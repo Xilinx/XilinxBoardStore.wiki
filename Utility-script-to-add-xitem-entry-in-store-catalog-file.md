@@ -25,6 +25,8 @@ The following fields for xitem entry are taken from user :
 `python add_xitem_entry.py --store_dir <store_root_dir_path> --xitem_file <xitem_json_path>  --config_root "board_dir_path_as_relative_store_root" --description <description> --product <tool_name (Vivado/sdx)> --version <tool_version> --major_version <store catalog major_version> --minor_version <store_catalog minor version> --mark_latest <True/False , to mark this xitem as latest revision>
 `
  
+# Note: Please use the utility script in master branch.
+
 # Version:
 
 Python Version Supported: 2.7.x
