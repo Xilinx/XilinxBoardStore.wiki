@@ -2,11 +2,6 @@ _### Contact Xilinx for how to enable this feature. Write an email to : 'danielm
 
 # Vivado Tcl Flow to install boards and set board repo path
 
-### Set the download path to the xhub
-```tcl
-set_property LOCAL_ROOT_DIR {/home/my_board_store} [xhub::get_xstores xilinx_board_store]
-```
-
 ### Get the initial meta data files
 ```tcl
 xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
