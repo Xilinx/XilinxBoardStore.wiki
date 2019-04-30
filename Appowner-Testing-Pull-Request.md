@@ -27,8 +27,8 @@ xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
 
 ```bash
 #Invoke commands in bash shell
-mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>
-cp -r <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/* <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/
+mkdir <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/Vivado/<version>/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>
+cp -r <WORKING_DIR>/MY_GIT_REPO1/XilinxBoardStore/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/* <WORKING_DIR>/MY_STORE_ROOT_DIR/XilinxBoardStore/Vivado/<version>/boards/<MY_COMPANY>/<MY_NEW_BOARD_SHORT_NAME>/
 ```
 
 #### D) Update store catalog file 
