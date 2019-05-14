@@ -42,8 +42,8 @@ Please use the utility script in master branch.
 
 # Version:
 
-Python Version Supported: 2.7.x
+Python Version Supported: 3.1.x
 
 Board Schema File Supported: 2.0
 
-Xitem.json Schema version : 1.1
+Xitem.json Schema version : 1.0
