@@ -34,4 +34,4 @@ Python Version Supported: 3.1.x
 
 Store catalog version Supported: 2.0
 
-Xitem.json Schema version : 1.1
+Xitem.json Schema version : 1.0
