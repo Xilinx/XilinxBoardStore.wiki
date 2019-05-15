@@ -40,7 +40,7 @@ The following fields of xitem are indirectly inferred from the board.xml:
 
 # Version:
 
-Python Version Supported: 3.1.x
+Python Version Supported: 3.3.x
 
 Board Schema File Supported: 2.0
 
