@@ -30,7 +30,7 @@ Please use the utility script in master branch.
 
 # Version:
 
-Python Version Supported: 3.1.x
+Python Version Supported: 3.3.x
 
 Store catalog version Supported: 2.0
 
