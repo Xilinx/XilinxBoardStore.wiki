@@ -14,6 +14,7 @@ xhub::install [xhub::get_xitems]
 xhub::install [xhub::get_xitems *myboard*]
 ```
 
+
 ### How to access installed board files in project flow ?
 ```tcl
 set_param board.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores xilinx_board_store]]
