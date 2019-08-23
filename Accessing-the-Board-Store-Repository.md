@@ -1,4 +1,4 @@
-_### Contact Xilinx for how to enable this feature. Write an email to : 'vasantr@xilinx.com’_
+_### Contact Xilinx for how to enable this feature. Write an email to : 'cdunlap@xilinx.com’_
 
 # Vivado Tcl Flow to install boards and set board repo path
 
