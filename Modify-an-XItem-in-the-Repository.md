@@ -1,1 +1,1 @@
-once user modified any board files and submitted in the repository. He as to update the commit-id entry for that board item in the item-list catalog json file inisde catalog folder.  
+once user modified any board files and submitted in the repository. He has to update the commit-id entry for that board item in the item-list catalog json file inisde catalog folder.  
