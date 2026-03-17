@@ -1,2 +1,2 @@
-## How to resolve merge conflicts when raising a Pull Request?
+## 1. How to resolve merge conflicts when raising a Pull Request?
 Please follow steps in Github official documentation to resolve merge conflicts: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-on-github
