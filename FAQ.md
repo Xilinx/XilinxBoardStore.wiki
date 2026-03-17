@@ -16,3 +16,7 @@ To reduce pull request (PR) merge turnaround time, board file contributors are s
 * Verify the board.xml, part0_pins.xml, and preset.xml files using the Board File Linter.
 * Validate the xitem.json file using a JSON linter utility.
 * It is recommended to use the Python script referenced in the wiki documentation to accurately generate and validate the xitem.json file.
+
+## 6. Where can I find a reference folder to create board files?
+A reference example of the board file folder structure is available in the Xilinx Board Store repository at the following location:
+https://github.com/Xilinx/XilinxBoardStore/tree/2018.1-dev/boards/example_vendor/example_board
