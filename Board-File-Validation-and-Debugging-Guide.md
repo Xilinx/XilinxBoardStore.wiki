@@ -256,6 +256,8 @@ in a pull request.
 <h2>Recommended Pre‑PR Practices</h2>
 
 <ul>
+  <li>Run linter checks on all three xml files</li>
+  <li>Create correct xitem.json using Python utility script</li>
   <li>Validate file structure before submission</li>
   <li>Review mappings carefully after interface changes</li>
   <li>Keep commits minimal and focused</li>
