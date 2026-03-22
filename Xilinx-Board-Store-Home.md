@@ -52,6 +52,12 @@ Once the App Owner(s) gave the blessing for the merge, the Gate Keeper can compl
 
 ------------------------------
 
+## Board File Validation and Debugging 
+
+[Click here to access Board File Validation and Debugging Guid](https://github.com/Xilinx/XilinxBoardStore/wiki/Board-File-Validation-&-Debugging-Guide)
+
+------------------------------
+
 ## Frequently Asked Questions
 
 [Click here to access the FAQ page](FAQ)
