@@ -1,10 +1,3 @@
-<h1>Board File Validation &amp; Debugging Guide</h1>
-
-<p><em>Reference for Contributors</em></p>
-
-<hr/>
-
-<h2>Purpose</h2>
 
 <p>
 This document provides a <strong>pre‑submission validation checklist</strong> for contributors
