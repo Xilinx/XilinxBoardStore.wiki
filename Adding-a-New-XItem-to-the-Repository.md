@@ -8,6 +8,9 @@ _In this document, the Git branch can be refereed as *master* or *\<branch\>* bu
 
 ### 1. Create and develop your board data file
 The expectation is that you have already developed the board data file and are ready to contribute to xilinx board store.
+In order to create a Board File it is essential to understand [Board File Structure](https://github.com/Xilinx/XilinxBoardStore/wiki/Board-File-Structure).
+
+You can use this [Example Board file](https://github.com/Xilinx/XilinxBoardStore/tree/2018.1-dev/boards/example_vendor/example_board) in our repository as a starting point to create your board files.
 
 Note: Additional information about Creating new board files can be found inside the [Vivado Design Suite User Guide](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug895-vivado-system-level-design-entry.pdf#nameddest=xBoardInterfaceFile)(UG895)
 
