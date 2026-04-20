@@ -11,7 +11,7 @@ The expectation is that you have already developed the board data file and are r
 
 In order to create a Board File it is essential to understand [Board File Structure](https://github.com/Xilinx/XilinxBoardStore/wiki/Board-File-Structure).
 
-You can use this [Example Board file](https://github.com/Xilinx/XilinxBoardStore/tree/2018.1-dev/boards/example_vendor/example_board) in our repository as a starting point to create your board files as per Board File Structure.
+You can use this [Example Board file](https://github.com/Xilinx/XilinxBoardStore/tree/2018.1-dev/boards/example_vendor/example_board) in our repository as a starting point to create your board files as per the required structure
 
 Note: Additional information about Creating new board files can be found inside the [Vivado Design Suite User Guide](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Introduction?tocId=lPcebrMfruv~69iq5dA8~Q)(UG895) under Board File section.
 
