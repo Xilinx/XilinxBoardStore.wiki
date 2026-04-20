@@ -1,4 +1,3 @@
-# Board File Structure Reference
 
 This page defines the required structure and contents for platform board files contributed to the XilinxBoardStore repository.
 
