@@ -12,7 +12,7 @@ To create a board file, users should first familiarize themselves with the [Boar
 
 An [Example Board file](https://github.com/Xilinx/XilinxBoardStore/tree/2018.1-dev/boards/example_vendor/example_board) is available in the Xilinx Board Store repository and can be used as a reference or starting point when developing custom board files. Users are expected to adapt this example to meet their specific board requirements while maintaining compliance with the defined structure.
 
-Detailed guidance on creating and customizing board files is provided in the [Vivado Design Suite User Guide](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Introduction?tocId=lPcebrMfruv~69iq5dA8~Q)(UG895), under the Board File section. This document describes the supported board file elements and helps users tailor the example files to their design needs.
+Detailed guidance on creating and customizing board files is provided in the [Vivado Design Suite User Guide](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Introduction?tocId=lPcebrMfruv~69iq5dA8~Q)(UG895), under the [Board File](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Board-File) section. This document describes the supported board file elements and helps users tailor the example files to their design needs.
 
 After the board file has been created, it must be validated using the [Vivado Board file linter utility](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Board-File-Linter). The linter checks the correctness and completeness of the board XML files for boards based on AMD devices and helps identify common structural and syntax issues prior to submission.
 
