@@ -77,13 +77,13 @@ For the complete step-by-step guide, see: [How to use the Xilinx Board Store](ht
 
 ------------------------------
 ## How to Contribute a New board data files to the Repository
+Contributing follows a simple progression. Before starting, confirm the correct target branch on the [Current Branch for Contribution](https://github.com/Xilinx/XilinxBoardStore/wiki/Current-Branch-for-Contribution) page — contributions go to a release-specific branch, not always `master`.
 
-[Initial Setup Flow for the Contributor](Initial-Setup-Flow-for-the-Contributor)
-
-[Adding a new xitem to the repository](Adding-a-New-XItem-to-the-Repository)
-
-[Modify an existing xitem in the repository](Modify-an-XItem-in-the-Repository)
-
+| Step | What it covers | Guide |
+|------|----------------|-------|
+| **1. Set up your environment** | Create a GitHub account, fork the repository, configure Git, and clone the correct branch | [Initial Setup Flow for the Contributor](https://github.com/Xilinx/XilinxBoardStore/wiki/Initial-Setup-Flow-for-the-Contributor) |
+| **2a. Add a new board** | Create board data files, generate the `xitem.json` metadata, validate with the board file linter, and submit a pull request | [Adding a New XItem to the Repository](https://github.com/Xilinx/XilinxBoardStore/wiki/Adding-a-New-XItem-to-the-Repository) |
+| **2b. Update an existing board** | Modify board files and update the corresponding catalog entry | [Modify an XItem in the Repository](https://github.com/Xilinx/XilinxBoardStore/wiki/Modify-an-XItem-in-the-Repository) |
 ------------------------------
 
 ## Workflow between the Contributor, the Gate Keeper and the XItem Owner
