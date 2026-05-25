@@ -87,7 +87,16 @@ Contributing follows a simple progression. Before starting, confirm the correct 
 ------------------------------
 
 ## Workflow between the Contributor, the Gate Keeper and the XItem Owner
+The review process has two paths depending on who is submitting the change:
 
+| Scenario | Flow |
+|----------|------|
+| **xitem Owner submitting their own board** | Owner submits PR → Gatekeeper verifies revision number → Gatekeeper merges |
+| **Contributor updating a board they don't own** | Contributor submits PR → Gatekeeper assigns to xitem Owner → Owner reviews and approves → Gatekeeper merges |
+
+> **Key rule:** Only the xitem owner may increment the xitem revision number. A new revision makes the update visible to all users via `xhub::refresh_catalog`.
+
+For the full process, see: [Workflow for submitting an update to the Xilinx Board Store](https://github.com/Xilinx/XilinxBoardStore/wiki/Workflow-Contributor-Gatekeeper-XItemOwner)
 [Workflow for submitting an update to the Xilinx Board Store](Workflow-Contributor-Gatekeeper-XItemOwner)
 
 ------------------------------
