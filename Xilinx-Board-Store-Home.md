@@ -61,17 +61,6 @@ set_param board.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores xilinx
 
 Once set, the installed boards appear in the Vivado **Board** selection dialog and are available in the IP Catalog and IP Integrator.
 
-### Other Useful Commands
-
-| Task | Command |
-|------|---------|
-| List all available boards | `xhub::get_xitems` |
-| View properties of a board | `report_property [lindex [xhub::get_xitems] 0]` |
-| Update all installed boards | `xhub::update [xhub::get_xitems]` |
-| Update a specific board | `xhub::update [xhub::get_xitems *myboard*]` |
-| Uninstall all boards | `xhub::uninstall [xhub::get_xitems]` |
-| Uninstall a specific board | `xhub::uninstall [xhub::get_xitems *myboard*]` |
-
 For the complete step-by-step guide, see: [How to use the Xilinx Board Store](https://github.com/Xilinx/XilinxBoardStore/wiki/Accessing-the-Board-Store-Repository)
 
 
