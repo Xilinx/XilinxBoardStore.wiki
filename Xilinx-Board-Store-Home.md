@@ -125,14 +125,18 @@ For the full testing procedure, see: [How to test the pull request before reques
 ------------------------------
 
 ## For the Gate Keeper
+The AMD Gatekeeper coordinates the final stage of the review process — triaging incoming pull requests, routing them to the right xitem owners, and completing the merge once all approvals are confirmed.
 
-Once a new pull request has been submitted by a contributor, it's the role of the Gate Keeper to notify the App Owner(s) of the pull request.
+| Responsibility | Details |
+|----------------|---------|
+| **Triage the PR** | Review the incoming pull request and identify which xitem(s) are affected |
+| **Notify xitem Owner(s)** | Assign the PR to the relevant owner(s) for review — a single PR may span multiple xitems, each requiring its own owner's sign-off |
+| **Verify approval** | Confirm the xitem owner has blessed the changes and incremented the revision number |
+| **Merge and close** | Merge the PR into the repository, add a closing comment, and close the pull request |
 
-Most of the pull request will most likely cover a single xitem but it could be that a single pull request covers multiple xitems at once. In this case, each of the App Owners must test and validate their own board.
+> **For new xitems:** Before closing, also add the corresponding entry to the `xstore.json` catalog file so the board becomes discoverable in the store.
 
-Once the App Owner(s) gave the blessing for the merge, the Gate Keeper can complete the pull request and merge it inside Xilinx repository:
-
-[How to merge a pull request after blessing from the App Owner?](Gatekeeper-Merging-Pull-Request)
+For the full merge procedure, see: [How to merge a pull request after blessing from the App Owner](https://github.com/Xilinx/XilinxBoardStore/wiki/Gatekeeper-Merging-Pull-Request)
 
 ------------------------------
 
