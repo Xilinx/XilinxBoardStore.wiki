@@ -10,7 +10,7 @@ Start by familiarizing yourself with the [Board File Structure](https://github.c
 
 An [example board file](https://github.com/Xilinx/XilinxBoardStore/tree/2018.1-dev/boards/example_vendor/example_board) is available in the repository and can be used as a reference or starting point. Adapt this example to your specific board while maintaining compliance with the defined structure.
 
-Detailed guidance on the supported board file elements is provided in the [Vivado Design Suite User Guide (UG895)](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Board-File), under the **Board File** section.
+Detailed guidance on the supported board file elements is provided in the [Vivado Design Suite User Guide (UG895)](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Board-File), under the **Board File** section. For a step-by-step walkthrough of each XML element using the example board as a reference — with inline attribute descriptions and direct links to the corresponding UG895 sections — see the [Board File Creation Guide: From Example to Custom Board](https://github.com/Xilinx/XilinxBoardStore/wiki/Board-File-Creation-Guide:-From-Example-to-Custom-Board).
 
 Once your board files are ready, validate them using the [Vivado Board File Linter](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Board-File-Linter). The linter checks the correctness and completeness of the XML files and identifies common structural and syntax issues before submission.
 
