@@ -129,9 +129,21 @@ For the full merge procedure, see: [How to merge a pull request after blessing f
 
 ------------------------------
 
-## Board File Validation and Debugging 
+## Pull Request Rejected? Board File Validation and Debugging
+Before opening a pull request, all three board files — `board.xml`, `part0_pins.xml`, and `preset.xml` — must be complete, consistent, and locally validated. The table below summarizes the most common reasons pull requests are rejected:
 
-[Click here to access Board File Validation and Debugging Guide](https://github.com/Xilinx/XilinxBoardStore/wiki/Board-File-Validation-and-Debugging-Guide)
+| Category | Common Issue |
+|----------|--------------|
+| **Structure** | One or more required files are missing or placed in a subdirectory |
+| **Mapping** | Logical ports declared in `board.xml` but not mapped to physical pins |
+| **Pins** | Pin names referenced in `board.xml` are not defined in `part0_pins.xml` |
+| **Presets** | Stale or mismatched preset entries in `preset.xml` |
+| **Hygiene** | Debug artifacts (`.log`, `.jou`, `.str`) included in the commit |
+
+> Run the **board file linter** on all three XML files and generate a correct `xitem.json` using the provided Python utility script before raising a pull request.
+
+For the complete validation checklist and debugging guidance, see: [Board File Validation and Debugging Guide](https://github.com/Xilinx/XilinxBoardStore/wiki/Board-File-Validation-and-Debugging-Guide)
+
 
 ------------------------------
 
