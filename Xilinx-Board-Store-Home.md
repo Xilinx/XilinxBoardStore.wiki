@@ -1,4 +1,3 @@
-# XilinxBoardStore
 Welcome to the **Xilinx Board Store** — an open-source repository of board data files for use with the AMD Vivado Design Suite.
 
 ## What Are Board Data Files?
