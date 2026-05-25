@@ -1,7 +1,28 @@
 # XilinxBoardStore
-Welcome to the Xilinx Board Store GitHub Repository!
+Welcome to the **Xilinx Board Store** — an open-source repository of board data files for use with the AMD Vivado Design Suite.
 
-The Board Store is an open source repository of Board data files designed primarily for use with the Xilinx Vivado Design Suite. An **xitem** corresponds to a group or collection of one or more Board data files that is published and maintained by an owner. The xitem owner acts as a gatekeeper for that code and we only accept contributions for an app from the owner. In addition, the entire repository is managed by a Xilinx gatekeeper that controls pushes to the private and public repos.
+## What Are Board Data Files?
+
+Board data files describe the physical hardware of an FPGA or SoC development board to Vivado. When you select a board in a Vivado project, these files allow the tool to automatically recognize and configure on-board interfaces — such as DDR memory, Ethernet, UART, GPIO, and more — based on the board's actual hardware connections. This eliminates the need to manually look up pin assignments and IP settings, accelerating your design setup.
+
+## What is the Board Store?
+
+The Board Store is a community-maintained collection of board data files contributed by AMD, third-party board vendors, and the broader user community. It provides a single location where you can find board support for a wide range of development boards and immediately use them within Vivado's IP Catalog and IP Integrator.
+
+> **Supported from:** Vivado 2019.1 and later
+
+## How the Repository is Organized
+
+Each entry in the Board Store is called an **xitem** — a versioned collection of board data files for a specific board. Every xitem has a designated **owner** who is responsible for its accuracy and maintenance.
+
+The repository uses a three-role model to ensure quality:
+
+| Role | Responsibility |
+|------|----------------|
+| **Contributor** | Submits new boards or updates to existing boards via pull requests. |
+| **xitem Owner** | Reviews and approves changes to their specific board's files. Contributions are only accepted from or approved by the designated owner. |
+| **AMD Gatekeeper** | Oversees the entire repository, reviews all pull requests, and controls merges into the main branch. |
+
 
 To contribute, either by adding a new board as a xitem, or by modifying an existing xitem, please send an email to:
 xilinx_store_support@amd.com
