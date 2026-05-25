@@ -102,8 +102,19 @@ For the full process, see: [Workflow for submitting an update to the Xilinx Boar
 ------------------------------
 
 ## For the XItem Owner
+Before raising a pull request, contributors are responsible for locally validating their board in Vivado. This ensures the xitem loads and is detected correctly prior to review, reducing unnecessary back-and-forth during the approval process.
 
-[How to test the pull request before requesting the merge?](Appowner-Testing-Pull-Request)
+| Step | What it does |
+|------|--------------|
+| **Set up a local store** | Create a local download directory and point Vivado's `xhub` to it |
+| **Patch in the new board** | Copy the board files from the cloned repo into the local store directory |
+| **Update the catalog** | Run the utility script to add the xitem entry to the local store catalog |
+| **Verify in Vivado** | Trigger a catalog refresh and confirm the board appears in the xitem list |
+
+> **Before raising a pull request:** Complete this validation locally and confirm the board loads correctly in Vivado. Submitting a pre-validated PR reduces review cycles and avoids unnecessary back-and-forth with the xitem owner.
+
+For the full testing procedure, see: [How to test the pull request before requesting the merge](https://github.com/Xilinx/XilinxBoardStore/wiki/Appowner-Testing-Pull-Request)
+
 
 ------------------------------
 
