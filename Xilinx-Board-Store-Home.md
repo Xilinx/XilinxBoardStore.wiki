@@ -29,8 +29,51 @@ xilinx_store_support@amd.com
 
 ------------------------------
 ## User Access to the Xilinx Board Store
+Depending on your goal, there are two ways to access the Board Store:
 
-[How to use the Xilinx Board Store](Accessing-the-Board-Store-Repository)
+| Goal | Method |
+|------|--------|
+| **Use an existing board** in a Vivado project | Install boards directly from within Vivado using the built-in `xhub` Tcl commands |
+| **Contribute** a new board or update an existing one | Clone the GitHub repository and submit a pull request |
+
+### Quick Start: Installing Boards via Vivado Tcl Console
+
+The `xhub` commands let you browse, install, and manage boards without leaving Vivado.
+
+**Step 1 — Refresh the Board Store catalog:**
+```tcl
+xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
+```
+
+**Step 2 — Install boards:**
+```tcl
+# Install all available boards
+xhub::install [xhub::get_xitems]
+
+# Or install a specific board (wildcard supported)
+xhub::install [xhub::get_xitems *myboard*]
+```
+
+**Step 3 — Make installed boards available in your project:**
+```tcl
+set_param board.repoPaths [get_property LOCAL_ROOT_DIR [xhub::get_xstores xilinx_board_store]]
+```
+
+Once set, the installed boards appear in the Vivado **Board** selection dialog and are available in the IP Catalog and IP Integrator.
+
+### Other Useful Commands
+
+| Task | Command |
+|------|---------|
+| List all available boards | `xhub::get_xitems` |
+| View properties of a board | `report_property [lindex [xhub::get_xitems] 0]` |
+| Update all installed boards | `xhub::update [xhub::get_xitems]` |
+| Update a specific board | `xhub::update [xhub::get_xitems *myboard*]` |
+| Uninstall all boards | `xhub::uninstall [xhub::get_xitems]` |
+| Uninstall a specific board | `xhub::uninstall [xhub::get_xitems *myboard*]` |
+
+For the complete step-by-step guide, see: [How to use the Xilinx Board Store](https://github.com/Xilinx/XilinxBoardStore/wiki/Accessing-the-Board-Store-Repository)
+
 
 ------------------------------
 ## How to Contribute a New board data files to the Repository
