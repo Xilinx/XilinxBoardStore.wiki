@@ -1,4 +1,3 @@
- # Modify an XItem in the Repository
 
 > **Important — Branch Selection:** Contributions go to a release-specific branch, not always `master`. Before running any `git` commands in this guide, check the [current branch accepting contributions](https://github.com/Xilinx/XilinxBoardStore/wiki/Current-Branch-for-Contribution) and substitute it wherever `<branch>` appears.
 
