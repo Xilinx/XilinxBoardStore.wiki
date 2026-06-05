@@ -1,5 +1,5 @@
 
-This guide walks you through creating a complete set of board data files for a new board, using the [example board files](https://github.com/Xilinx/XilinxBoardStore/tree/2018.1-dev/boards/example_vendor/example_board) as a starting point. Each XML element is explained inline and cross-referenced to the corresponding tag definition in the [Vivado Design Suite User Guide (UG895)](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Board-File).
+This guide walks you through creating a complete set of board data files for a new board, using the [example board files](https://github.com/Xilinx/XilinxBoardStore/tree/2018.1-dev/boards/example_vendor/example_board) as a starting point. Each XML element is explained inline and cross-referenced to the corresponding tag definition in the [Vivado Design Suite User Guide (UG895)](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Introduction?tocId=lPcebrMfruv~69iq5dA8~Q).
 
 ---
 
