@@ -51,7 +51,7 @@ Then edit each file to reflect your board. The sections below explain every elem
 | `url` | Product page URL for reference. |
 | `preset_file` | Name of the accompanying preset file. Always `preset.xml`. |
 
-> **UG895 reference:** [Board](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Board)
+> **UG895 reference:** [Board](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Board)
 
 ---
 
@@ -79,7 +79,7 @@ Optional. Provides a board image displayed in the Vivado board selection dialog.
 
 Lists the physical hardware revisions of the board that this file supports. Use the revision number printed on the board's silkscreen (e.g., `1.0`, `2.1`). Each revision gets its own `<revision>` entry with a unique `id` starting from `0`.
 
-> **UG895 reference:** [Compatible Board Revisions](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Compatible-Board-Revisions)
+> **UG895 reference:** [Compatible Board Revisions](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Compatible-Board-Revisions)
 
 ---
 
@@ -105,7 +105,7 @@ Lists the physical hardware revisions of the board that this file supports. Use 
 
 Optional board-level metadata. Common uses include heat sink type, PCB revision, and temperature ranges. Most boards do not require these. Remove the section if unused.
 
-> **UG895 reference:** [Parameters](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Parameters)
+> **UG895 reference:** [Parameters](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Parameters?tocId=7EgEjuS636XgzD1OjBYgBw)
 
 ---
 
@@ -126,7 +126,7 @@ Declares any hardware jumpers or DIP switches that affect which interfaces are a
 
 If your board has no such mode-switching hardware, remove the section entirely.
 
-> **UG895 reference:** [Jumpers](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Jumpers)
+> **UG895 reference:** [Jumpers](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Jumpers)
 
 ---
 
@@ -165,7 +165,7 @@ The FPGA component is always named `part0` and uses `type="fpga"`. This is the c
 | `part_name` | The exact Vivado part string (e.g., `xc7k325tffg900-2`). Must match Vivado's part database exactly. |
 | `pin_map_file` | Always `part0_pins.xml`. |
 
-> **UG895 reference:** [Components](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Components)
+> **UG895 reference:** [Components](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Components)
 
 ---
 
@@ -205,7 +205,7 @@ Common interface types:
 | SPI | `xilinx.com:interface:spi_rtl:1.0` |
 | PCIe (7-series) | `xilinx.com:interface:pcie_7x_mgt_rtl:1.0` |
 
-> **UG895 reference:** [Interface](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Interface)
+> **UG895 reference:** [Interface](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Interfaces)
 
 ---
 
@@ -249,7 +249,7 @@ This is where you map the interface's logical signal names (as defined by the in
 | `port_index` | Bit index within the bus (0-based). |
 | `component_pin` | The logical signal name defined in `part0_pins.xml` that maps to the physical package pin. |
 
-> **UG895 reference:** [Port Map](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Port-Map), [Pin Map](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Pin-Map)
+> **UG895 reference:** [Port Map](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Port-Map), [Pin Map](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Pin-Map)
 
 ---
 
@@ -314,7 +314,7 @@ Each peripheral chip or connector on the board (DDR, Ethernet PHY, LED bank, etc
 
 Common `sub_type` values: `ddr`, `ethernet`, `led`, `push_button`, `switch`, `uart`, `system_clock`, `mgt_clock`, `system_reset`, `memory_flash_bpi`, `memory_flash_qspi`, `sfp`, `connector`, `fmc_lpc`, `fmc_hpc`.
 
-> **UG895 reference:** [Component Modes](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Component-Modes)
+> **UG895 reference:** [Component Modes](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Component-Modes)
 
 ---
 
@@ -330,7 +330,7 @@ Common `sub_type` values: `ddr`, `ethernet`, `led`, `push_button`, `switch`, `ua
 
 Declares the JTAG scan chain. For single-FPGA boards, this is always a single chain with `part0` at position `0`. If other devices (e.g., a second FPGA or JTAG bridge) are in the chain, add them as additional `<position>` entries.
 
-> **UG895 reference:** [JTAG Chains](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/JTAG-Chains)
+> **UG895 reference:** [JTAG Chains](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/JTAG-Chains)
 
 ---
 
@@ -352,7 +352,7 @@ For simple chips with no explicit `<pins>` in the component definition, the indi
 
 `typical_delay`, `min_delay`, and `max_delay` are optional routing delay hints in nanoseconds.
 
-> **UG895 reference:** [Connections](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Connections)
+> **UG895 reference:** [Connections](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Connections)
 
 ---
 
@@ -374,7 +374,7 @@ For simple chips with no explicit `<pins>` in the component definition, the indi
 
 Optional. Guides Vivado's IP Integrator to automatically suggest the correct board interface when a user instantiates a specific IP core. Most boards do not need this section unless you want to fine-tune interface auto-connection behavior. Remove it if unused.
 
-> **UG895 reference:** [IP Associated Rules](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/IP-Associated-Rules)
+> **UG895 reference:** [IP Associated Rules](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/IP-Associated-Rules)
 
 ---
 
@@ -416,7 +416,7 @@ This file maps every logical signal name used in `board.xml`'s `<pin_map compone
 
 > **Tip:** Pins in a differential pair should be consecutive index entries. The positive (`_P`) and negative (`_N`) sides of a clock or data pair must both be declared.
 
-> **UG895 reference:** [Pins](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Pins)
+> **UG895 reference:** [Pins](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Pins)
 
 ---
 
@@ -441,7 +441,7 @@ Each `<ip_preset>` block in the file corresponds to a `preset_proc` attribute va
 
 For each interface that has a `preset_proc` attribute in `board.xml`, create a matching `<ip_preset>` block in `preset.xml`. The `preset_proc_name` must match exactly.
 
-> **UG895 reference:** [Understanding Preset Files](https://web.archive.org/web/20230925134259/https://docs.xilinx.com/r/en-US/ug895-vivado-system-level-design-entry/Understanding-Preset-Files)
+> **UG895 reference:** [Understanding Preset Files](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Understanding-Preset-Files)
 
 ---
 
@@ -467,4 +467,4 @@ xhub::refresh_catalog [xhub::get_xstores xilinx_board_store]
 report_property [lindex [xhub::get_xitems *<YOUR_BOARD_SHORT_NAME>*] 0]
 ```
 
-For complete linter usage instructions, see [Steps to Use the Board File Linter](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Steps-to-Use-Board-File-Linter).
+For complete linter usage instructions, see [Steps to Use the Board File Linter](https://docs.amd.com/r/en-US/ug895-vivado-system-level-design-entry/Board-File-Linter).
